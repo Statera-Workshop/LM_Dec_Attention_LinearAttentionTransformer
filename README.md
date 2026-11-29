@@ -4,8 +4,8 @@ LinearAttentionTransformer - Attention family, decoder-only byte-level language 
 
 ## Status
 
-- Verification level: **Reviewed**
-- Failure class: Experiment Incomplete: not run yet
+- Verification level: **Runnable**
+- Failure class: Implementation Unverified: overfit check not passed
 
 ## Provenance
 
@@ -20,7 +20,8 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 
 ## Results
 
-- No results yet.
+- Parameters: 19.27 M
+- Causality check: pass (largest change of earlier outputs 0.0e+00)
 
 ## Tests
 

@@ -1,0 +1,24 @@
+{
+ "model": "linattn",
+ "repo": "(new) lucidrains/linear-attention-transformer",
+ "target_repo": "LM_Dec_Attention_LinearAttentionTransformer",
+ "category": "Attention",
+ "upstream": "lucidrains/linear-attention-transformer (MIT)",
+ "unified": [
+  "linear attention, causal"
+ ],
+ "torch": "2.5.1+cu124",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "stage": "overfit",
+ "started": "2026-11-30 07:45:24",
+ "smoke": false,
+ "first_ce": 5.737968444824219,
+ "last_ce": 0.001394249266013503,
+ "passed": true,
+ "pass_loss": 0.5,
+ "steps": 400,
+ "seconds": 10.2,
+ "lr": 0.001,
+ "note": "overfit uses Adam 1e-3 on 4 x 256 bytes; only an implementation check",
+ "bf16": true
+}
